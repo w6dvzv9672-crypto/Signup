@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fortnite — Drop In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="Fortnite home">
+        <span class="brand-mark">F</span>
+        <span>FORTNITE</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#news">Discover</a>
+        <a href="#modes">Modes</a>
+        <a href="#battle-pass">Battle Pass</a>
+        <a href="#community">Community</a>
+      </nav>
+      <button class="icon-button" type="button" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="download-button" href="#download">Get the game</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-characters" aria-hidden="true">
+          <div class="character character-left">
+            <div class="head"></div><div class="torso"></div><div class="legs"></div>
+          </div>
+          <div class="character character-right">
+            <div class="head"></div><div class="torso"></div><div class="legs"></div>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">CHAPTER 5 <span></span> SEASON 4</p>
+          <h1>ABSOLUTE<br>ZERO</h1>
+          <p class="lede">The island is changing. Drop in, gear up, and fight your way through a world where every match is a new story.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#download">Play for free <b>→</b></a>
+            <button class="trailer-button" type="button" id="trailerButton">
+              <span class="play">▶</span>
+              Watch trailer
+            </button>
+          </div>
+        </div>
+
+        <div class="season-card" id="battle-pass">
+          <p>NOW IN THE</p>
+          <strong>BATTLE PASS</strong>
+          <span>72 DAYS LEFT</span>
+        </div>
+      </section>
+
+      <section class="news" id="news">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Latest intel</p>
+            <h2>THE DROP ZONE</h2>
+          </div>
+          <a href="#">View all <span>→</span></a>
+        </div>
+
+        <div class="cards" id="modes">
+          <article class="card card-featured">
+            <div class="card-art art-one"><span>NEW</span></div>
+            <div class="card-copy">
+              <p>Update · 3 min read</p>
+              <h3>New map, new rules</h3>
+              <a href="#" aria-label="Read new map article">Read article <span>→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art art-two"></div>
+            <div class="card-copy">
+              <p>Weapons · 2 min read</p>
+              <h3>The vault opens</h3>
+              <a href="#" aria-label="Read vault article">Read article <span>→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-art art-three"></div>
+            <div class="card-copy">
+              <p>Community · 4 min read</p>
+              <h3>Creator showcase</h3>
+              <a href="#" aria-label="Read creator showcase">Read article <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="trailerModal" aria-hidden="true">
+      <button class="modal-close" type="button" aria-label="Close trailer">×</button>
+      <div class="modal-content">
+        <span>▶</span>
+        <p>TRAILER PREVIEW</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
